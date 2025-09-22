@@ -1,0 +1,4 @@
+com\ipaas\taskmanager\controller\UsuarioControllerTest.class
+com\ipaas\taskmanager\service\UsuarioServiceTest.class
+com\ipaas\taskmanager\service\TarefaServiceTest.class
+com\ipaas\taskmanager\TaskManagerApiApplicationTests.class
